@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "midnight-english",
+    "title": "Midnight, English",
+    "description": "Slowed Western favourites for the small hours.",
+    "year": 2024,
+    "cover": null,
+    "songSlugs": [
+      "shocky-shocky",
+      "what-a-shame",
+      "guten-tag",
+      "snap",
+      "it-s-only",
+      "kids",
+      "welcome-home-son",
+      "after-dark",
+      "dream-in-colour",
+      "by-your-side",
+      "down-the-line",
+      "stitches",
+      "wait-a-minute",
+      "closer",
+      "something-just-like-this",
+      "paris",
+      "falling",
+      "reggae-calypso",
+      "best-of-me",
+      "knock-knock",
+      "another-love",
+      "bailando",
+      "love-me",
+      "hips-don-t-lie",
+      "6-30",
+      "fairytale",
+      "airplanes",
+      "jocelyn-flores",
+      "wildest-dreams",
+      "habibi"
+    ],
+    "artist": "Various Artists"
+  },
+  {
+    "slug": "bollywood-reverb",
+    "title": "Bollywood Reverb",
+    "description": "Hindi cinema soundtracks, stretched into atmosphere.",
+    "year": 2024,
+    "cover": "images/hi/h1.jpg",
+    "songSlugs": [
+      "criminal-slowed-and-reverb",
+      "no-love",
+      "ik-vaari-aa",
+      "lae-dooba",
+      "mere-bina-slowed-and-reverb",
+      "proper-patola",
+      "bhaag-milkha-bhaag",
+      "besabriyaan-slowed-and-reverb",
+      "hey-ya",
+      "radha-slowed"
+    ],
+    "artist": "Various Artists"
+  },
+  {
+    "slug": "latin-heat",
+    "title": "Latin Heat",
+    "description": "Spanish-language anthems with golden warmth.",
+    "year": 2023,
+    "cover": "images/es/s1.jpg",
+    "songSlugs": [
+      "con-calma",
+      "danza-kuduro",
+      "love-story",
+      "bailando-2",
+      "despacito",
+      "mi-gata",
+      "c-est-la-vie"
+    ],
+    "artist": "Various Artists"
+  },
+  {
+    "slug": "after-hours-electronic",
+    "title": "After Hours: Electronic",
+    "description": "Synthetic textures for the long drive home.",
+    "year": 2024,
+    "cover": null,
+    "songSlugs": [
+      "feel-good-inc",
+      "gypsy-heart",
+      "forza-horizon-5-theme",
+      "linked",
+      "alone",
+      "alone-2",
+      "track-one",
+      "nightfall",
+      "golden-hour",
+      "velvet",
+      "afterglow",
+      "reverie"
+    ],
+    "artist": "Various Artists"
+  }
+]

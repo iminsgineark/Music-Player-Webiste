@@ -1,0 +1,134 @@
+[
+  {
+    "id": "v001",
+    "slug": "criminal-slowed-and-reverb-visual",
+    "title": "Criminal (RA.One) Slowed & Reverb",
+    "artist": "Vishal Dadlani",
+    "type": "Music Video",
+    "poster": "images/hi/h1.jpg",
+    "audioSlug": "criminal-slowed-and-reverb",
+    "src": null,
+    "duration": 180
+  },
+  {
+    "id": "v002",
+    "slug": "no-love-visual",
+    "title": "No Love (Slowed)",
+    "artist": "Shubh",
+    "type": "Live Performance",
+    "poster": "images/hi/h10.jpg",
+    "audioSlug": "no-love",
+    "src": null,
+    "duration": 217
+  },
+  {
+    "id": "v003",
+    "slug": "ik-vaari-aa-visual",
+    "title": "Ik Vaari Aa (Slowed & Reverb)",
+    "artist": "Arijit Singh",
+    "type": "Concert",
+    "poster": "images/hi/h2.jpg",
+    "audioSlug": "ik-vaari-aa",
+    "src": null,
+    "duration": 254
+  },
+  {
+    "id": "v004",
+    "slug": "lae-dooba-visual",
+    "title": "Lae Dooba (Slowed & Reverb)",
+    "artist": "Sunidhi Chauhan",
+    "type": "Behind The Scenes",
+    "poster": "images/hi/h3.jpg",
+    "audioSlug": "lae-dooba",
+    "src": null,
+    "duration": 291
+  },
+  {
+    "id": "v005",
+    "slug": "mere-bina-slowed-and-reverb-visual",
+    "title": "Mere Bina (Crook) Slowed & Reverb",
+    "artist": "Nikhil DSouza",
+    "type": "Music Video",
+    "poster": "images/hi/h4.jpg",
+    "audioSlug": "mere-bina-slowed-and-reverb",
+    "src": null,
+    "duration": 328
+  },
+  {
+    "id": "v006",
+    "slug": "proper-patola-visual",
+    "title": "Proper Patola (Slowed & Reverb)",
+    "artist": "Diljit Dosanjh",
+    "type": "Live Performance",
+    "poster": "images/hi/h5.jpg",
+    "audioSlug": "proper-patola",
+    "src": null,
+    "duration": 365
+  },
+  {
+    "id": "v007",
+    "slug": "bhaag-milkha-bhaag-visual",
+    "title": "Bhaag Milkha Bhaag (Slowed)",
+    "artist": "Siddharth Mahadevan",
+    "type": "Concert",
+    "poster": "images/hi/h6.jpg",
+    "audioSlug": "bhaag-milkha-bhaag",
+    "src": null,
+    "duration": 202
+  },
+  {
+    "id": "v008",
+    "slug": "besabriyaan-slowed-and-reverb-visual",
+    "title": "Besabriyaan (M.S. Dhoni) Slowed & Reverb",
+    "artist": "Armaan Malik",
+    "type": "Behind The Scenes",
+    "poster": "images/hi/h7.jpg",
+    "audioSlug": "besabriyaan-slowed-and-reverb",
+    "src": null,
+    "duration": 239
+  },
+  {
+    "id": "v009",
+    "slug": "hey-ya-visual",
+    "title": "Hey Ya! (Slowed & Reverb)",
+    "artist": "Shankar Mahadevan",
+    "type": "Music Video",
+    "poster": "images/hi/h8.jpg",
+    "audioSlug": "hey-ya",
+    "src": null,
+    "duration": 276
+  },
+  {
+    "id": "v010",
+    "slug": "radha-slowed-visual",
+    "title": "Radha (Jab Harry Met Sejal) Slowed",
+    "artist": "Shankar Mahadevan",
+    "type": "Live Performance",
+    "poster": "images/hi/h9.jpg",
+    "audioSlug": "radha-slowed",
+    "src": null,
+    "duration": 313
+  },
+  {
+    "id": "v011",
+    "slug": "con-calma-visual",
+    "title": "Con Calma (Slowed & Reverb)",
+    "artist": "Daddy Yankee",
+    "type": "Concert",
+    "poster": "images/es/s1.jpg",
+    "audioSlug": "con-calma",
+    "src": null,
+    "duration": 350
+  },
+  {
+    "id": "v012",
+    "slug": "danza-kuduro-visual",
+    "title": "Danza Kuduro",
+    "artist": "Don Omar",
+    "type": "Behind The Scenes",
+    "poster": "images/es/s2.jpg",
+    "audioSlug": "danza-kuduro",
+    "src": null,
+    "duration": 187
+  }
+]

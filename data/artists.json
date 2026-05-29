@@ -1,0 +1,685 @@
+[
+  {
+    "slug": "gorillaz",
+    "name": "Gorillaz",
+    "songSlugs": [
+      "feel-good-inc"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A defining voice in the Aurelia rotation — selections that lean into space, warmth, and the long fade.",
+    "genres": [
+      "electronic"
+    ]
+  },
+  {
+    "slug": "bunt",
+    "name": "Bunt",
+    "songSlugs": [
+      "gypsy-heart"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Curated here for after-hours listening: slowed tempos, deep low-end, and a cinematic sense of distance.",
+    "genres": [
+      "electronic"
+    ]
+  },
+  {
+    "slug": "eugy-x-mr-eazi",
+    "name": "Eugy x Mr Eazi",
+    "songSlugs": [
+      "shocky-shocky"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Featured across our late-night collections for a sound that feels both intimate and widescreen.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "fh5",
+    "name": "FH5",
+    "songSlugs": [
+      "forza-horizon-5-theme"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A recurring presence on Aurelia, chosen for tracks that reward headphones and dim light.",
+    "genres": [
+      "electronic"
+    ]
+  },
+  {
+    "slug": "jim-yosef-x-anna-yvette",
+    "name": "Jim Yosef x Anna Yvette",
+    "songSlugs": [
+      "linked"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Part of the platform’s curated canon — emotive, textured, and built for repeat play.",
+    "genres": [
+      "electronic"
+    ]
+  },
+  {
+    "slug": "leyla-blue",
+    "name": "Leyla Blue",
+    "songSlugs": [
+      "what-a-shame"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A defining voice in the Aurelia rotation — selections that lean into space, warmth, and the long fade.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "ps-hitsquad",
+    "name": "PS Hitsquad",
+    "songSlugs": [
+      "guten-tag"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Curated here for after-hours listening: slowed tempos, deep low-end, and a cinematic sense of distance.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "rosa-linn",
+    "name": "Rosa Linn",
+    "songSlugs": [
+      "snap"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Featured across our late-night collections for a sound that feels both intimate and widescreen.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "stan",
+    "name": "Stan",
+    "songSlugs": [
+      "it-s-only"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A recurring presence on Aurelia, chosen for tracks that reward headphones and dim light.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "mgmt",
+    "name": "MGMT",
+    "songSlugs": [
+      "kids"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Part of the platform’s curated canon — emotive, textured, and built for repeat play.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "franc-moody",
+    "name": "Franc Moody",
+    "songSlugs": [
+      "welcome-home-son",
+      "dream-in-colour"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A defining voice in the Aurelia rotation — selections that lean into space, warmth, and the long fade.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "mr-kitty",
+    "name": "Mr.Kitty",
+    "songSlugs": [
+      "after-dark"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Curated here for after-hours listening: slowed tempos, deep low-end, and a cinematic sense of distance.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "jonas-blue-ft-raye",
+    "name": "Jonas Blue ft. Raye",
+    "songSlugs": [
+      "by-your-side"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Featured across our late-night collections for a sound that feels both intimate and widescreen.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "remi-wolf",
+    "name": "Remi Wolf",
+    "songSlugs": [
+      "down-the-line"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A recurring presence on Aurelia, chosen for tracks that reward headphones and dim light.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "shawn-mendes",
+    "name": "Shawn Mendes",
+    "songSlugs": [
+      "stitches"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Part of the platform’s curated canon — emotive, textured, and built for repeat play.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "alan-walker",
+    "name": "Alan Walker",
+    "songSlugs": [
+      "alone"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A defining voice in the Aurelia rotation — selections that lean into space, warmth, and the long fade.",
+    "genres": [
+      "electronic"
+    ]
+  },
+  {
+    "slug": "willow-smith",
+    "name": "Willow Smith",
+    "songSlugs": [
+      "wait-a-minute"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Curated here for after-hours listening: slowed tempos, deep low-end, and a cinematic sense of distance.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "marshmello",
+    "name": "Marshmello",
+    "songSlugs": [
+      "alone-2"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Featured across our late-night collections for a sound that feels both intimate and widescreen.",
+    "genres": [
+      "electronic"
+    ]
+  },
+  {
+    "slug": "the-chainsmokers-ft-halsey",
+    "name": "The Chainsmokers ft. Halsey",
+    "songSlugs": [
+      "closer"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A recurring presence on Aurelia, chosen for tracks that reward headphones and dim light.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "coldplay",
+    "name": "Coldplay",
+    "songSlugs": [
+      "something-just-like-this"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Part of the platform’s curated canon — emotive, textured, and built for repeat play.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "the-chainsmokers",
+    "name": "The Chainsmokers",
+    "songSlugs": [
+      "paris"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A defining voice in the Aurelia rotation — selections that lean into space, warmth, and the long fade.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "trevor-daniel",
+    "name": "Trevor Daniel",
+    "songSlugs": [
+      "falling"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Curated here for after-hours listening: slowed tempos, deep low-end, and a cinematic sense of distance.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "russ-millions-x-buni-x-yv",
+    "name": "Russ Millions x Buni x YV",
+    "songSlugs": [
+      "reggae-calypso"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Featured across our late-night collections for a sound that feels both intimate and widescreen.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "neffex",
+    "name": "NEFFEX",
+    "songSlugs": [
+      "best-of-me"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A recurring presence on Aurelia, chosen for tracks that reward headphones and dim light.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "timo-wayne-x-m24",
+    "name": "Timo Wayne x M24",
+    "songSlugs": [
+      "knock-knock"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Part of the platform’s curated canon — emotive, textured, and built for repeat play.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "tom-odell",
+    "name": "Tom Odell",
+    "songSlugs": [
+      "another-love"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A defining voice in the Aurelia rotation — selections that lean into space, warmth, and the long fade.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "enrique-iglesias-ft-sean-paul",
+    "name": "Enrique Iglesias ft. Sean Paul",
+    "songSlugs": [
+      "bailando"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Curated here for after-hours listening: slowed tempos, deep low-end, and a cinematic sense of distance.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "justin-bieber",
+    "name": "Justin Bieber",
+    "songSlugs": [
+      "love-me"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Featured across our late-night collections for a sound that feels both intimate and widescreen.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "shakira",
+    "name": "Shakira",
+    "songSlugs": [
+      "hips-don-t-lie"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A recurring presence on Aurelia, chosen for tracks that reward headphones and dim light.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "russ-millions",
+    "name": "Russ Millions",
+    "songSlugs": [
+      "6-30"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Part of the platform’s curated canon — emotive, textured, and built for repeat play.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "alexander-rybak",
+    "name": "Alexander Rybak",
+    "songSlugs": [
+      "fairytale"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A defining voice in the Aurelia rotation — selections that lean into space, warmth, and the long fade.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "b-o-b-ft-hayley-williams",
+    "name": "B.o.B ft. Hayley Williams",
+    "songSlugs": [
+      "airplanes"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Curated here for after-hours listening: slowed tempos, deep low-end, and a cinematic sense of distance.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "xxxtentacion",
+    "name": "XXXTENTACION",
+    "songSlugs": [
+      "jocelyn-flores"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Featured across our late-night collections for a sound that feels both intimate and widescreen.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "taylor-swift",
+    "name": "Taylor Swift",
+    "songSlugs": [
+      "wildest-dreams"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A recurring presence on Aurelia, chosen for tracks that reward headphones and dim light.",
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "slug": "ricky-rich",
+    "name": "Ricky Rich",
+    "songSlugs": [
+      "habibi"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "Part of the platform’s curated canon — emotive, textured, and built for repeat play.",
+    "genres": [
+      "slowed-reverb"
+    ]
+  },
+  {
+    "slug": "aurelia-sessions",
+    "name": "Aurelia Sessions",
+    "songSlugs": [
+      "track-one",
+      "nightfall",
+      "golden-hour",
+      "velvet",
+      "afterglow",
+      "reverie"
+    ],
+    "lang": "en",
+    "image": null,
+    "bio": "A defining voice in the Aurelia rotation — selections that lean into space, warmth, and the long fade.",
+    "genres": [
+      "electronic"
+    ]
+  },
+  {
+    "slug": "vishal-dadlani",
+    "name": "Vishal Dadlani",
+    "songSlugs": [
+      "criminal-slowed-and-reverb"
+    ],
+    "lang": "hi",
+    "image": "images/hi/h1.jpg",
+    "bio": "Curated here for after-hours listening: slowed tempos, deep low-end, and a cinematic sense of distance.",
+    "genres": [
+      "bollywood"
+    ]
+  },
+  {
+    "slug": "shubh",
+    "name": "Shubh",
+    "songSlugs": [
+      "no-love"
+    ],
+    "lang": "hi",
+    "image": "images/hi/h10.jpg",
+    "bio": "Featured across our late-night collections for a sound that feels both intimate and widescreen.",
+    "genres": [
+      "bollywood"
+    ]
+  },
+  {
+    "slug": "arijit-singh",
+    "name": "Arijit Singh",
+    "songSlugs": [
+      "ik-vaari-aa"
+    ],
+    "lang": "hi",
+    "image": "images/hi/h2.jpg",
+    "bio": "A recurring presence on Aurelia, chosen for tracks that reward headphones and dim light.",
+    "genres": [
+      "bollywood"
+    ]
+  },
+  {
+    "slug": "sunidhi-chauhan",
+    "name": "Sunidhi Chauhan",
+    "songSlugs": [
+      "lae-dooba"
+    ],
+    "lang": "hi",
+    "image": "images/hi/h3.jpg",
+    "bio": "Part of the platform’s curated canon — emotive, textured, and built for repeat play.",
+    "genres": [
+      "bollywood"
+    ]
+  },
+  {
+    "slug": "nikhil-dsouza",
+    "name": "Nikhil DSouza",
+    "songSlugs": [
+      "mere-bina-slowed-and-reverb"
+    ],
+    "lang": "hi",
+    "image": "images/hi/h4.jpg",
+    "bio": "A defining voice in the Aurelia rotation — selections that lean into space, warmth, and the long fade.",
+    "genres": [
+      "bollywood"
+    ]
+  },
+  {
+    "slug": "diljit-dosanjh",
+    "name": "Diljit Dosanjh",
+    "songSlugs": [
+      "proper-patola"
+    ],
+    "lang": "hi",
+    "image": "images/hi/h5.jpg",
+    "bio": "Curated here for after-hours listening: slowed tempos, deep low-end, and a cinematic sense of distance.",
+    "genres": [
+      "bollywood"
+    ]
+  },
+  {
+    "slug": "siddharth-mahadevan",
+    "name": "Siddharth Mahadevan",
+    "songSlugs": [
+      "bhaag-milkha-bhaag"
+    ],
+    "lang": "hi",
+    "image": "images/hi/h6.jpg",
+    "bio": "Featured across our late-night collections for a sound that feels both intimate and widescreen.",
+    "genres": [
+      "bollywood"
+    ]
+  },
+  {
+    "slug": "armaan-malik",
+    "name": "Armaan Malik",
+    "songSlugs": [
+      "besabriyaan-slowed-and-reverb"
+    ],
+    "lang": "hi",
+    "image": "images/hi/h7.jpg",
+    "bio": "A recurring presence on Aurelia, chosen for tracks that reward headphones and dim light.",
+    "genres": [
+      "bollywood"
+    ]
+  },
+  {
+    "slug": "shankar-mahadevan",
+    "name": "Shankar Mahadevan",
+    "songSlugs": [
+      "hey-ya",
+      "radha-slowed"
+    ],
+    "lang": "hi",
+    "image": "images/hi/h8.jpg",
+    "bio": "Part of the platform’s curated canon — emotive, textured, and built for repeat play.",
+    "genres": [
+      "bollywood"
+    ]
+  },
+  {
+    "slug": "daddy-yankee",
+    "name": "Daddy Yankee",
+    "songSlugs": [
+      "con-calma"
+    ],
+    "lang": "es",
+    "image": "images/es/s1.jpg",
+    "bio": "A defining voice in the Aurelia rotation — selections that lean into space, warmth, and the long fade.",
+    "genres": [
+      "latin"
+    ]
+  },
+  {
+    "slug": "don-omar",
+    "name": "Don Omar",
+    "songSlugs": [
+      "danza-kuduro"
+    ],
+    "lang": "es",
+    "image": "images/es/s2.jpg",
+    "bio": "Curated here for after-hours listening: slowed tempos, deep low-end, and a cinematic sense of distance.",
+    "genres": [
+      "latin"
+    ]
+  },
+  {
+    "slug": "indila",
+    "name": "Indila",
+    "songSlugs": [
+      "love-story"
+    ],
+    "lang": "es",
+    "image": "images/es/s7.jpg",
+    "bio": "Featured across our late-night collections for a sound that feels both intimate and widescreen.",
+    "genres": [
+      "latin"
+    ]
+  },
+  {
+    "slug": "enrique-iglesias",
+    "name": "Enrique Iglesias",
+    "songSlugs": [
+      "bailando-2"
+    ],
+    "lang": "es",
+    "image": "images/es/s3.jpg",
+    "bio": "A recurring presence on Aurelia, chosen for tracks that reward headphones and dim light.",
+    "genres": [
+      "latin"
+    ]
+  },
+  {
+    "slug": "luis-fonsi-ft-justin-bieber",
+    "name": "Luis Fonsi ft. Justin Bieber",
+    "songSlugs": [
+      "despacito"
+    ],
+    "lang": "es",
+    "image": "images/es/s4.jpg",
+    "bio": "Part of the platform’s curated canon — emotive, textured, and built for repeat play.",
+    "genres": [
+      "latin"
+    ]
+  },
+  {
+    "slug": "standly-el-barto",
+    "name": "Standly, El Barto",
+    "songSlugs": [
+      "mi-gata"
+    ],
+    "lang": "es",
+    "image": "images/es/s6.jpg",
+    "bio": "A defining voice in the Aurelia rotation — selections that lean into space, warmth, and the long fade.",
+    "genres": [
+      "latin"
+    ]
+  },
+  {
+    "slug": "khaled",
+    "name": "Khaled",
+    "songSlugs": [
+      "c-est-la-vie"
+    ],
+    "lang": "es",
+    "image": "images/es/s5.jpg",
+    "bio": "Curated here for after-hours listening: slowed tempos, deep low-end, and a cinematic sense of distance.",
+    "genres": [
+      "latin"
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "trending",
+    "name": "Trending",
+    "blurb": "What the platform is playing on loop right now.",
+    "accent": "#C9A227"
+  },
+  {
+    "slug": "new-releases",
+    "name": "New Releases",
+    "blurb": "Freshly added to the Aurelia library.",
+    "accent": "#B08D57"
+  },
+  {
+    "slug": "electronic",
+    "name": "Electronic",
+    "blurb": "Synthetic textures for the midnight drive.",
+    "accent": "#8C6E3F"
+  },
+  {
+    "slug": "pop",
+    "name": "Pop",
+    "blurb": "Hooks that never left your head.",
+    "accent": "#D4AF37"
+  },
+  {
+    "slug": "slowed-reverb",
+    "name": "Slowed + Reverb",
+    "blurb": "Time stretched. Space widened. Pure atmosphere.",
+    "accent": "#9C7A3C"
+  },
+  {
+    "slug": "bollywood",
+    "name": "Bollywood",
+    "blurb": "Hindi cinema’s biggest moments, reimagined.",
+    "accent": "#C8893B"
+  },
+  {
+    "slug": "latin",
+    "name": "Latin",
+    "blurb": "Heat, rhythm, and golden-hour energy.",
+    "accent": "#CDA349"
+  }
+]
